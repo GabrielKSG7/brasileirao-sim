@@ -113,8 +113,8 @@ Os dados brutos e o `.duckdb` não vão para o Git: são regerados pela ingestã
 - [x] Ajuste de hiperparâmetros em 2019–2025 (congelados em `config/model_params.json`)
 - [x] Backtest 2019–2026 e métricas (RPS, log loss, Brier, calibração, bootstrap) no dbt
 - [ ] Avaliação de temporada de 2026 após a última rodada (02/12/2026)
-- [ ] Site estático
-- [ ] v1.0.0
+- [x] Site estático (GitHub Pages)
+- [x] v1.0.0
 - [ ] Atualização semanal em 2027
 
 ## Licença
